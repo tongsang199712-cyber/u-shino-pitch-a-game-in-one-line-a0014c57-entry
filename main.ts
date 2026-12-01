@@ -1,6 +1,9 @@
 // Pitch a Game in One Line: UNDO — the undo button is a character who
 // remembers every timeline you erased, and hates you for it.
 // Writes the pitch to /output/entry.txt, exactly 1-140 chars, no newline.
+// The gate (RULES.txt): /output/entry.txt must be UTF-8 text of 1 to 140
+// characters, not only white space — so the program validates the line's
+// length and single-line shape before writing it out.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const PITCH =
